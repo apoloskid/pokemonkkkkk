@@ -1,0 +1,25 @@
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin: 10px 0;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+canvas {
+    image-rendering: pixelated;
+    border: 4px solid #ff0000;
+    background-color: #70c070;
+}
